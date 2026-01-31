@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>Für dich bebee ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Arial", sans-serif;
+      background: linear-gradient(180deg, #ffdde1, #ee9ca7);
+      color: #333;
+    }
+    section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+    .card {
+      background: white;
+      border-radius: 20px;
+      max-width: 600px;
+      margin: auto;
+      padding: 40px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+    }
+    h1, h2 {
+      color: #ff4b5c;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    li::before {
+      content: "❤️ ";
+    }
+    button {
+      background: #ff4b5c;
+      color: white;
+      border: none;
+      padding: 15px 30px;
+      border-radius: 30px;
+      font-size: 16px;
+      cursor: pointer;
+      margin: 10px;
+    }
+    button:hover {
+      background: #ff2f45;
+    }
+    .hidden {
+      display: none;
+      margin-top: 20px;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+
+<section>
+  <div class="card">
+    <h1>Hallooo ❤️</h1>
+    <p>
+      Ich hab eine kleine seite gemachtt hoffe es funktioniert :)
+    </p>
+    <p>
+      BIN überglückich schon 10 monate mit dir zusammen zu sein
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="card">
+    <h2>Ein paar Gründe, warum du perfekt bist</h2>
+    <ul>
+      <li>Dein Lächeln macht alles besser</li>
+      <li>Du bringst mich selbst an schlechten Tagen zum Lachen</li>
+      <li>Du bist klug, stark und wunderschön</li>
+      <li>Mit dir fühlt sich alles richtig an</li>
+      <li>Und ich liebeee es mit dir zu kuscheln !</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="card">
+    <h2>Eine kleine Fragee</h2>
+    <p>Liebst du mich?</p>
+    <button onclick="yesLove()">Ja 💕</button>
+    <button onclick="noLove()">Nein 😜</button>
+
+    <div id="yes" class="hidden">
+      <p> supaaa </p>
+      <p>Ich liebe dich auch. Mehr als alles andere 💕</p>
+    </div>
+
+    <div id="no" class="hidden">
+      <p>😱 wasss , bestimmt verklickt</p>
+      <p>oder neugierig was hier steht nhh</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="card">
+    <h2>:)</h2>
+    <p>
+      Danke, dass du in meinem Leben bist.  
+      Danke, dass du du bist.
+    </p>
+    <p>
+      Ich verspreche dir,  
+      immer an deiner Seite zu sein.
+    </p>
+    <p><strong>Ich liebe dich ❤️</strong></p>
+  </div>
+</section>
+
+<script>
+  function yesLove() {
+    document.getElementById("yes").style.display = "block";
+    document.getElementById("no").style.display = "none";
+  }
+
+  function noLove() {
+    document.getElementById("no").style.display = "block";
+    document.getElementById("yes").style.display = "none";
+  }
+</script>
+
+</body>
+</html>
